@@ -1,0 +1,4 @@
+Task11.sql
+UPDATE students 
+SET marks = 95.50 
+WHERE student_id = 101;

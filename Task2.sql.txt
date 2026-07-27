@@ -1,0 +1,3 @@
+Task2.sql
+SHOW TABLES;
+DESCRIBE students;

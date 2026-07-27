@@ -1,0 +1,9 @@
+Task1.sql
+CREATE TABLE students (
+    student_id INT PRIMARY KEY,
+    name VARCHAR(100),
+    course VARCHAR(100),
+    marks INT,
+    city VARCHAR(50),
+    email VARCHAR(100)
+);

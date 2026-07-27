@@ -1,0 +1,13 @@
+Task13.sql
+equal to(=):
+
+SELECT * FROM students 
+WHERE marks = 92.00;
+Greater than(>):
+
+SELECT * FROM students 
+WHERE marks > 80.00;
+Less than(<):
+
+SELECT * FROM students 
+WHERE marks < 85.00;

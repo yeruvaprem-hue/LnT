@@ -1,0 +1,2 @@
+Task5.sql
+CREATE TABLE students_backup AS SELECT * FROM students;

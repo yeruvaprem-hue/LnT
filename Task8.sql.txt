@@ -1,0 +1,6 @@
+Task8.sql
+INSERT INTO students (student_id, name, course, marks, city, email, remarks) 
+VALUES 
+(102, 'Diya Patel', 'Information Technology', 92.00, 'Mumbai', 'diya.p@example.com', 'Outstanding'),
+(103, 'Rohan Iyer', 'Data Engineering', 76.50, 'Chennai', 'rohan.iyer@example.com', 'Good'),
+(104, 'Kavya Singh', 'Computer Science', 85.00, 'Delhi', 'kavya.s@example.com', 'Very Good');

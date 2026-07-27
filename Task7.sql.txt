@@ -1,0 +1,3 @@
+Task7.sql
+INSERT INTO students (student_id, name, course, marks, city, email, remarks) 
+VALUES (101, 'Aarav Sharma', 'Computer Science', 88.50, 'Bengaluru', 'aarav.sharma@example.com', 'Excellent');

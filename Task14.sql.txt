@@ -1,0 +1,13 @@
+Task14.sql
+Using BETWEEN on marks:
+
+SELECT * FROM students 
+WHERE marks BETWEEN 75.00 AND 95.00;
+Using IN on course:
+
+SELECT * FROM students 
+WHERE course IN ('Computer Science', 'Data Engineering');
+Using LIKE on name:
+
+SELECT * FROM students 
+WHERE name LIKE 'A%';

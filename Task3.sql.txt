@@ -1,0 +1,2 @@
+Task3.sql
+ALTER TABLE students ADD COLUMN remarks VARCHAR(255);

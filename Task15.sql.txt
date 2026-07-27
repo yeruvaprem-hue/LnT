@@ -1,0 +1,16 @@
+Task15.sql
+Combining AND / OR on course and marks:
+
+SELECT * FROM students 
+WHERE course = 'Computer Science' AND marks > 80.00;
+
+SELECT * FROM students 
+WHERE course = 'Data Engineering' OR marks > 90.00;
+
+Using COUNT(), AVG(), and MAX() on marks:
+
+SELECT 
+    COUNT(marks) AS Total_Students_With_Marks, 
+    AVG(marks) AS Average_Marks, 
+    MAX(marks) AS Highest_Mark 
+FROM students;

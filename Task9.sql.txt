@@ -1,0 +1,3 @@
+Task9.sql
+SELECT * FROM students;
+SELECT name, marks FROM students;
